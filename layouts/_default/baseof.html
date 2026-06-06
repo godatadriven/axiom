@@ -1,7 +1,7 @@
 {{- $imgFavIconIco := partial "cdn-src" (dict "Site" $.Site "Page" . "src" .Site.Params.image.faviconIco) -}}
 {{- $imgFavIconAlt := partial "cdn-src" (dict "Site" $.Site "Page" . "src" .Site.Params.image.faviconAlt) -}}
 {{- $imgAppIcon := partial "cdn-src" (dict "Site" $.Site "Page" . "src" .Site.Params.image.icon1To1) -}}
-{{- $langCode := .Site.LanguageCode | default "en-us" -}}
+{{- $langCode := default "en-us" -}}
 <!doctype html>
 <html lang="{{ $langCode }}">
 <head>

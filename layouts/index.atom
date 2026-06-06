@@ -3,7 +3,7 @@
 {{- if ge $limit 1 -}}
 {{- $pages = $pages | first $limit -}}
 {{- end -}}
-{{- $langCode := .Site.LanguageCode | default "en-us" -}}
+{{- $langCode := default "en-us" -}}
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ $langCode }}">
   <title>{{ .Site.Title }}</title>
