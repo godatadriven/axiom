@@ -3,7 +3,7 @@
 {{- $twitterSVG := partial "svg/twitter.svg" (dict "class" "w-6 h-6 fill-current") -}}
 {{- $facebookSVG := partial "svg/facebook.svg" (dict "class" "w-6 h-6 fill-current" "viewbox" "-7 -3.5 39 39") -}}
 {{- $facebookApp := .Site.Params.services.facebookApp -}}
-{{- $share := .Site.Data.services.share -}}
+{{- $share := hugo.Data.services.share -}}
 {{- /* Use isset instead of default to support explicit empty array */ -}}
 {{- if isset .Site.Params.share "enable" -}}
   {{- $share = .Site.Params.share.enable -}}

@@ -1,7 +1,7 @@
 {{- $image := partial "svg/avatar.svg" (dict) | base64Encode -}}
 {{- $image = printf "%s%s" "data:image/svg+xml;base64," $image | safeURL -}}
 {{- $data := (dict "default" (dict "name" "Unknown" "uri" "#" "email" "#" "twitter" "#" "image" $image)) -}}
-{{- with .Site.Data.author }}
+{{- with hugo.Data.author }}
 {{- $data = . -}}
 {{- end }}
 {{- $author := "" -}}
