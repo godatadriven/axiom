@@ -27,12 +27,12 @@
     "chokidar-cli": "^3.0.0",
     "concat": "^1.0.3",
     "cssnano": "^6.0.5",
-    "del-cli": "^5.1.0",
+    "del-cli": "^7.0.0",
     "postcss": "^8.4.35",
     "postcss-cli": "^11.0.0",
     "postcss-import": "^16.0.1",
     "postcss-nesting": "^12.0.2",
-    "tailwindcss": "^2.2.19",
+    "tailwindcss": "^4.3.3",
     "terser": "^5.27.2"
   },
   "dependencies": {}
